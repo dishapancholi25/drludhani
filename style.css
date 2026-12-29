@@ -8,7 +8,7 @@
 @font-face{font-family:Body;src:url('./assets/fonts/body-regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:Body;src:url('./assets/fonts/body-bold.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
 @font-face{font-family:Body;src:url('./assets/fonts/body-italic.ttf') format('truetype');font-style:italic;font-weight:400;font-display:swap}
-@font-face{font-family:Signature;src:url('./assets/fonts/signature.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:Signature;src:url('./assets/fonts/signature.ttf') format('truetype');font-style:normal;font-weight:700;font-display:block}
 :root{--ink:#293441;--dark:#243b4d;--teal:#547e8b;--muted:#4f5e69;--cream:#f7f7f7;--white:#fff;--pale:#dce8ec;--gold:#a96f58;--line:#dce0e3;--accent:#a96f58;--shadow:0 18px 55px #23344a12}
 html{scroll-padding-top:95px}
 body{font-family:Body,Arial,sans-serif;font-size:clamp(16px,1.12vw,20px);line-height:1.95;background:#f7f7f7;letter-spacing:-.025em}
