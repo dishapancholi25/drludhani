@@ -310,3 +310,35 @@ footer .signature{color:#e5b6a5}footer .brand small,footer p{color:#e6d9d2}
         height: 26px;
     }
 }
+/* Email contact section */
+
+.email-contact {
+    margin-top: 24px;
+}
+
+.email-address {
+    display: block;
+    color: #634b38;
+    overflow-wrap: anywhere;
+    margin: 12px 0 18px;
+}
+
+.email-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 24px;
+    background-color: #634b38;
+    color: #f7f2e9;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.email-btn:hover {
+    background-color: #453326;
+    color: #f7f2e9;
+    transform: translateY(-2px);
+}
