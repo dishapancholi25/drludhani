@@ -265,3 +265,48 @@ footer .signature{color:#e5b6a5}footer .brand small,footer p{color:#e6d9d2}
  .num strong{font-size:clamp(2rem,8.5vw,2.65rem)}
 }
 @media(prefers-reduced-motion:reduce){.js .media-frame:not(.is-ready):before{animation:none}.js .media-frame img{transition:none}}
+/* Floating WhatsApp button */
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 58px;
+    height: 58px;
+    background-color: #25D366;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.18);
+    z-index: 9999;
+    transition: transform 0.3s ease,
+                background-color 0.3s ease;
+}
+
+.whatsapp-float svg {
+    width: 30px;
+    height: 30px;
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-4px);
+    background-color: #128C7E;
+    color: #ffffff;
+}
+
+@media (max-width: 600px) {
+    .whatsapp-float {
+        width: 50px;
+        height: 50px;
+        bottom: 18px;
+        right: 18px;
+    }
+
+    .whatsapp-float svg {
+        width: 26px;
+        height: 26px;
+    }
+}
