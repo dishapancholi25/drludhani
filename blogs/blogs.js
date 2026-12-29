@@ -1,11 +1,15 @@
+
 import { readPosts } from "../blog-demo-store.js";
 
 const container = document.getElementById("blog-list");
 const empty = document.getElementById("empty-blogs");
-
-// Display saved blogs
+const recentSection = document.getElementById("recent-blogs");
 
 function renderPosts() {
+
+    if (!container) {
+        return;
+    }
 
     container.replaceChildren();
 
@@ -14,38 +18,49 @@ function renderPosts() {
     try {
         posts = readPosts();
     } catch {
-        empty.hidden = false;
 
-        empty.textContent =
-            "Could not read demo posts from this browser.";
+        if (empty) {
+            empty.hidden = false;
+            empty.textContent = "Could not load blog posts.";
+        }
+
+        if (recentSection) {
+            recentSection.hidden = true;
+        }
 
         return;
     }
 
-    empty.hidden = posts.length > 0;
-    empty.textContent = "No blog posts yet.";
+    // Limit homepage to two recent blogs
 
-    for (const post of posts) {
+    const limit = Number(container.dataset.limit) || posts.length;
 
-        // Create blog card
+    const visiblePosts = posts.slice(0, limit);
+
+    if (empty) {
+        empty.hidden = posts.length > 0;
+        empty.textContent = "No blog posts yet.";
+    }
+
+    // Hide homepage section when there are no blogs
+
+    if (recentSection) {
+        recentSection.hidden = visiblePosts.length === 0;
+    }
+
+    // Generate blog cards
+
+    for (const post of visiblePosts) {
 
         const card = document.createElement("article");
-
         card.className = "bf-post";
 
-        // Blog image
-
         const image = document.createElement("img");
-
         image.src = post.image;
         image.alt = "Picture accompanying this blog update";
         image.loading = "lazy";
 
-        // Blog content container
-
         const content = document.createElement("div");
-
-        // Publication date
 
         const time = document.createElement("time");
 
@@ -59,26 +74,15 @@ function renderPosts() {
             year: "numeric"
         });
 
-        // Blog message
-
         const message = document.createElement("p");
-
         message.textContent = post.text;
 
-        // Assemble blog card
-
         content.append(time, message);
-
         card.append(image, content);
-
         container.append(card);
     }
 }
 
-// Load blogs when page opens
-
 renderPosts();
-
-// Update when browser storage changes
 
 window.addEventListener("storage", renderPosts);
