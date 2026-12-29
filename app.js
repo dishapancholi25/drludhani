@@ -5,7 +5,6 @@ const jobs=[
 ["Nov 2021 – Sep 2022","Senior Consultant","SS SPARSH Hospital · Bengaluru","India","Involved in one bilateral lung transplantation."],
 ["Oct 2020 – Nov 2021","Senior Consultant","MGM Healthcare · Chennai","India","Member of the multidisciplinary programme, with 35 heart and 22 lung transplantations, approximately 110 ECMO patients during COVID-19 and approximately five LVAD implantations during tenure."],
 ["Apr 2019 – Sep 2020","Senior Consultant","MIOT Hospitals · Chennai","India","Cardiothoracic and transplant surgery."],
-["Jan 2019 – Feb 2019","Observership","University of Pittsburgh Medical Center · Pittsburgh","USA","Heart and lung transplantation and mechanical circulatory support."],
 ["Aug 2017 – Dec 2018","Fellow Registrar","St Vincent’s Hospital · Sydney","Australia","Fellowship in heart and lung transplantation, mechanical support and minimally invasive surgery; programme experience included approximately 100 heart and 50 bilateral lung transplantations, 20 bilateral pulmonary endarterectomies and 30 DCD thoracic retrievals."],
 ["Jan 2016 – Jul 2017","Fellow Registrar","Royal Melbourne Hospital · Melbourne","Australia","Advanced cardiothoracic surgery."],
 ["Jul 2010 – Dec 2015","Junior Cardiac Consultant","G. Kuppuswamy Naidu Hospital · Coimbatore","India","Cardiac surgery."],
