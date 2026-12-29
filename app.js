@@ -65,3 +65,4 @@ if (document.readyState === "loading") {
 } else {
     addWhatsAppButton();
 }
+import("./blog-navigation.js").catch(console.error);

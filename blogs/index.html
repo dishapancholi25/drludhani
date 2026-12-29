@@ -1,0 +1,157 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f4ee">
+    <meta name="robots" content="noindex">
+
+    <title>Blogs | Dr. Prakash Ludhani</title>
+
+    <link rel="preload" href="../assets/fonts/signature.ttf"
+          as="font" type="font/ttf" crossorigin>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../blog-features.css">
+
+    <script src="../app.js" defer></script>
+    <script type="module" src="./blogs.js"></script>
+</head>
+
+<body class="blog-feature-page">
+
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Header -->
+
+    <header class="header">
+
+        <a class="brand" href="../">
+            <span class="brandname">
+                <span class="signature">Dr. Prakash Ludhani</span>
+                <small>Cardiothoracic &amp; transplant surgeon</small>
+            </span>
+        </a>
+
+        <nav id="nav" aria-label="Main navigation">
+
+            <a href="../about/">About</a>
+
+            <details class="expert-menu">
+
+                <summary>Clinical expertise</summary>
+
+                <div class="subnav">
+
+                    <a href="../expertise/">Overview</a>
+
+                    <a href="../expertise/transplantation/">
+                        Heart &amp; lung transplantation
+                    </a>
+
+                    <a href="../expertise/cardiac-surgery/">
+                        Cardiothoracic surgery
+                    </a>
+
+                    <a href="../expertise/circulatory-support/">
+                        Mechanical circulatory support
+                    </a>
+
+                    <a href="../expertise/organ-retrieval/">
+                        Thoracic organ retrieval
+                    </a>
+
+                </div>
+
+            </details>
+
+            <a href="../journey/">Career</a>
+            <a href="../research/">Research</a>
+            <a href="../patient-resources/">Patient resources</a>
+
+            <a href="../blogs/"
+               data-blog-nav="blogs"
+               aria-current="page">
+                Blogs
+            </a>
+            <a class="navcta" href="../consultation/">
+                Consultation
+            </a>
+
+        </nav>
+
+    </header>
+
+    <!-- Blogs section -->
+
+    <main id="main" class="bf-main">
+
+        <section class="bf-blogs-head">
+
+            <p class="eyebrow">BLOGS</p>
+
+            <h1>Updates &amp; insights.</h1>
+
+            <p>From Dr. Prakash Ludhani.</p>
+
+
+        </section>
+
+        <!-- Dynamically generated blog cards -->
+
+        <section id="blog-list"
+                 class="bf-blog-list"
+                 aria-label="Blog posts">
+        </section>
+
+        <!-- Empty state -->
+
+        <p id="empty-blogs"
+           class="bf-empty"
+           role="status">
+            No blog posts yet.
+        </p>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <div>
+            <a class="brand" href="../">
+                <span class="brandname">
+                    <span class="signature">
+                        Dr. Prakash Ludhani
+                    </span>
+
+                    <small>
+                        Cardiothoracic &amp; transplant surgeon
+                    </small>
+                </span>
+            </a>
+        </div>
+
+        <div class="footlinks">
+
+            <a href="../about/">About</a>
+            <a href="../expertise/">Clinical expertise</a>
+            <a href="../journey/">Career</a>
+            <a href="../research/">Research</a>
+            <a href="../patient-resources/">Patient resources</a>
+            <a href="../blogs/">Blogs</a>
+            <a href="../consultation/">Consultation</a>
+
+            <p>
+                Educational information only, not medical advice.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,402 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f4ee">
+    <meta name="robots" content="noindex">
+
+    <title>Admin Center | Dr. Prakash Ludhani</title>
+
+    <link rel="preload" href="../assets/fonts/signature.ttf"
+          as="font" type="font/ttf" crossorigin>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../blog-features.css">
+
+    <script src="../app.js" defer></script>
+    <script type="module" src="./admin.js"></script>
+</head>
+
+<body class="blog-feature-page">
+
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Header -->
+
+    <header class="header">
+
+        <a class="brand" href="../">
+            <span class="brandname">
+                <span class="signature">Dr. Prakash Ludhani</span>
+                <small>Cardiothoracic &amp; transplant surgeon</small>
+            </span>
+        </a>
+
+        <nav id="nav" aria-label="Main navigation">
+
+            <a href="../about/">About</a>
+
+            <details class="expert-menu">
+                <summary>Clinical expertise</summary>
+
+                <div class="subnav">
+                    <a href="../expertise/">Overview</a>
+                    <a href="../expertise/transplantation/">
+                        Heart &amp; lung transplantation
+                    </a>
+                    <a href="../expertise/cardiac-surgery/">
+                        Cardiothoracic surgery
+                    </a>
+                    <a href="../expertise/circulatory-support/">
+                        Mechanical circulatory support
+                    </a>
+                    <a href="../expertise/organ-retrieval/">
+                        Thoracic organ retrieval
+                    </a>
+                </div>
+            </details>
+
+            <a href="../journey/">Career</a>
+            <a href="../research/">Research</a>
+            <a href="../patient-resources/">Patient resources</a>
+
+            <a href="../blogs/" data-blog-nav="blogs">Blogs</a>
+
+
+            <a class="navcta" href="../consultation/">
+                Consultation
+            </a>
+
+        </nav>
+
+    </header>
+
+    <main id="main" class="bf-main">
+
+        <!-- Login screen -->
+
+        <section id="login-view"
+                 class="bf-auth"
+                 aria-labelledby="login-heading">
+
+            <div class="bf-auth-intro">
+
+                <p class="eyebrow">ADMIN CENTER</p>
+
+                <h1 id="login-heading">Welcome back.</h1>
+
+                <p>Manage your blog updates and account settings.</p>
+
+            </div>
+
+            <div class="bf-card">
+
+                <h2>Sign in</h2>
+
+                <form id="login-form" class="bf-form">
+
+                    <label for="login-email">Email address</label>
+
+                    <input id="login-email"
+                           type="email"
+                           autocomplete="username"
+                           placeholder="demo@example.com"
+                           required>
+
+                    <label for="login-password">Password</label>
+
+                    <div class="bf-password">
+
+                        <input id="login-password"
+                               type="password"
+                               autocomplete="off"
+                               placeholder="Enter demo password"
+                               required>
+
+                        <button type="button"
+                                class="bf-text"
+                                id="show-password"
+                                aria-controls="login-password"
+                                aria-pressed="false">
+                            Show
+                        </button>
+
+                    </div>
+
+                    <button type="submit" class="bf-button">
+                        Sign in to demo
+                    </button>
+
+                    <button type="button"
+                            class="bf-text"
+                            id="forgot-button">
+                        Forgot password?
+                    </button>
+
+                    <p id="login-status"
+                       class="bf-status"
+                       role="status"></p>
+
+                </form>
+
+                <div class="bf-demo-credentials">
+
+                    <strong>Demo credentials</strong>
+
+                    <p>
+                        Email: <code>demo@example.com</code>
+                        <br>
+                        Password: <code>Demo123!</code>
+                    </p>
+
+                    <button class="bf-text"
+                            id="fill-demo"
+                            type="button">
+                        Fill demo credentials
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Forgot password screen -->
+
+        <section id="forgot-view"
+                 class="bf-single"
+                 hidden
+                 aria-labelledby="forgot-heading">
+
+            <div class="bf-card">
+
+                <h2 id="forgot-heading">Reset password</h2>
+
+                <p>
+                    Enter your email to preview the password recovery flow.
+                </p>
+
+                <form id="forgot-form" class="bf-form">
+
+                    <label for="forgot-email">Email address</label>
+
+                    <input id="forgot-email"
+                           type="email"
+                           placeholder="demo@example.com"
+                           required>
+
+                    <button class="bf-button" type="submit">
+                        Request reset link
+                    </button>
+
+                    <button class="bf-text"
+                            type="button"
+                            id="back-to-login">
+                        Back to sign in
+                    </button>
+
+                    <p id="forgot-status"
+                       class="bf-status"
+                       role="status"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- Admin dashboard -->
+
+        <section id="dashboard-view"
+                 class="bf-dashboard"
+                 aria-labelledby="dashboard-heading"
+                 hidden>
+
+            <div class="bf-dashboard-top">
+
+                <div>
+
+                    <p class="eyebrow">ADMIN CENTER</p>
+
+                    <h1 id="dashboard-heading">
+                        Welcome, Dr. Ludhani.
+                    </h1>
+
+                    <p>Write and preview a new update.</p>
+
+                </div>
+
+                <button id="logout"
+                        type="button"
+                        class="bf-button bf-outline">
+                    Log out
+                </button>
+
+            </div>
+
+
+            <div class="bf-dashboard-grid">
+
+                <!-- Blog publishing section -->
+
+                <div class="bf-card">
+
+                    <h2>Publish a blog</h2>
+
+                    <form id="blog-form" class="bf-form">
+
+                        <label for="blog-image">
+                            Upload one picture
+                        </label>
+
+                        <div class="bf-upload">
+
+                            <input id="blog-image"
+                                   type="file"
+                                   accept="image/jpeg,image/png,image/webp"
+                                   required>
+
+                            <p class="bf-note">
+                                JPG, PNG or WebP, up to 10 MB.
+                            </p>
+
+                            <img id="image-preview"
+                                 alt="Selected picture preview"
+                                 hidden>
+
+                        </div>
+
+                        <label for="blog-content">
+                            Write your blog
+                        </label>
+
+                        <textarea id="blog-content"
+                                  rows="5"
+                                  placeholder="Share an update..."
+                                  aria-describedby="character-count"
+                                  required></textarea>
+
+                        <div class="bf-count"
+                             id="character-count"
+                             aria-live="polite">
+                            0 / 150 characters
+                        </div>
+
+                        <button type="submit"
+                                class="bf-button"
+                                id="publish-button">
+                            Publish demo blog
+                        </button>
+
+                        <p id="publish-status"
+                           class="bf-status"
+                           role="status"></p>
+
+                        <a class="bf-text" href="../blogs/">
+                            View blog preview
+                        </a>
+
+                    </form>
+
+                </div>
+
+                <!-- Account settings -->
+
+                <div class="bf-card">
+
+                    <h2>Account settings</h2>
+
+
+                    <details class="bf-settings">
+
+                        <summary>Change password</summary>
+
+                        <form id="change-form" class="bf-form">
+
+                            <label for="old-password">
+                                Current demo password
+                            </label>
+
+                            <input id="old-password"
+                                   type="password"
+                                   autocomplete="off"
+                                   required>
+
+                            <label for="new-password">
+                                New sample password
+                            </label>
+
+                            <input id="new-password"
+                                   type="password"
+                                   autocomplete="off"
+                                   minlength="8"
+                                   required>
+
+                            <label for="confirm-password">
+                                Confirm sample password
+                            </label>
+
+                            <input id="confirm-password"
+                                   type="password"
+                                   autocomplete="off"
+                                   minlength="8"
+                                   required>
+
+                            <button class="bf-button bf-outline"
+                                    type="submit">
+                                Preview password change
+                            </button>
+
+                            <p id="change-status"
+                               class="bf-status"
+                               role="status"></p>
+
+                        </form>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <div>
+            <a class="brand" href="../">
+                <span class="brandname">
+                    <span class="signature">Dr. Prakash Ludhani</span>
+                    <small>Cardiothoracic &amp; transplant surgeon</small>
+                </span>
+            </a>
+        </div>
+
+        <div class="footlinks">
+
+            <a href="../about/">About</a>
+            <a href="../expertise/">Clinical expertise</a>
+            <a href="../journey/">Career</a>
+            <a href="../research/">Research</a>
+            <a href="../patient-resources/">Patient resources</a>
+            <a href="../blogs/">Blogs</a>
+            <a href="../consultation/">Consultation</a>
+
+            <p>
+                Educational information only, not medical advice.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
