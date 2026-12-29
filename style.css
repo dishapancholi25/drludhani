@@ -273,8 +273,8 @@ footer .signature{color:#e5b6a5}footer .brand small,footer p{color:#e6d9d2}
     right: 25px;
     width: 58px;
     height: 58px;
-    background-color: #25D366;
-    color: #ffffff;
+    background-color: #634b38;
+    color:  #f7f2e9;
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -293,8 +293,8 @@ footer .signature{color:#e5b6a5}footer .brand small,footer p{color:#e6d9d2}
 
 .whatsapp-float:hover {
     transform: translateY(-4px);
-    background-color: #128C7E;
-    color: #ffffff;
+    background-color: #453326;
+    color: #f7f2e9
 }
 
 @media (max-width: 600px) {
